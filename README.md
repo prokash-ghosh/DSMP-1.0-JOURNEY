@@ -30,6 +30,9 @@ DSMP 1.0 Journey/
 ├── 04-Data Visualization/ # Data visualization with Matplotlib using sports & classic datasets
 │   └── week - 09/
 │
+├── project/               # End-to-end projects built during the mentorship
+│   └── indian-startup/    # Indian Startup Funding Analysis Streamlit dashboard
+│
 └── College Workshop/      # Practical workshop sessions covering Python basics and string manipulation
 ```
 
@@ -43,6 +46,7 @@ DSMP 1.0 Journey/
   - `numpy` - Vectorized operations and numerical computing
   - `pandas` - Data manipulation and analysis
   - `matplotlib` - Data visualization and plotting
+  - `streamlit` - Interactive web dashboards for data science projects
 
 ---
 
@@ -78,6 +82,18 @@ pip install -r requirements.txt
 ```bash
 jupyter notebook
 ```
+
+---
+
+## 🚀 Projects
+
+### Indian Startup Funding Analysis Dashboard
+An interactive Streamlit dashboard exploring Indian startup funding data (2015–2020) across **Overall Market Overview**, **StartUp Analysis (Company POV)**, and **Investors Analysis (Investor POV)**.
+
+- **Folder:** [`project/indian-startup/`](project/indian-startup/)
+- **Live App:** [Indian Startup Analysis on Streamlit](https://indian-startup-analysis-by-prokash.streamlit.app/)
+- **GitHub Repository:** [prokash-ghosh/Indian-Startup-Analysis](https://github.com/prokash-ghosh/Indian-Startup-Analysis)
+- **Tech Stack:** Python, Streamlit, Pandas, Matplotlib
 
 ---
 
