@@ -14,6 +14,7 @@ DSMP 1.0 Journey/
 ├── 01-Python/             # Python programming fundamentals, control flow, functions, OOP, and weekly tasks
 │   ├── week-01/
 │   ├── week-02/
+│   ├── week-03/
 │   ├── week-04/
 │   ├── week-05/
 │   └── Extra/
@@ -25,6 +26,9 @@ DSMP 1.0 Journey/
 │   ├── week-06/
 │   ├── week-07/
 │   └── week-08/
+│
+├── 04-Data Visualization/ # Data visualization with Matplotlib using sports & classic datasets
+│   └── week - 09/
 │
 └── College Workshop/      # Practical workshop sessions covering Python basics and string manipulation
 ```
@@ -38,7 +42,7 @@ DSMP 1.0 Journey/
 - **Core Libraries:**
   - `numpy` - Vectorized operations and numerical computing
   - `pandas` - Data manipulation and analysis
-  - `matplotlib` / `seaborn` - Data visualization (where applicable)
+  - `matplotlib` - Data visualization and plotting
 
 ---
 
@@ -46,8 +50,8 @@ DSMP 1.0 Journey/
 
 ### 1. Clone the repository:
 ```bash
-git clone <your-repository-url>
-cd "DSMP 1.0 Journey"
+git clone https://github.com/prokashghosh996-png/DSMP-1.0-JOURNEY.git
+cd DSMP-1.0-JOURNEY
 ```
 
 ### 2. Set up a virtual environment:
@@ -68,7 +72,7 @@ source .venv/bin/activate
 ```bash
 pip install -r requirements.txt
 ```
-*(If you don't have a `requirements.txt` yet, install the core packages directly: `pip install numpy pandas jupyter ipykernel`)*
+*(If you don't have a `requirements.txt` yet, install the core packages directly: `pip install numpy pandas matplotlib ipykernel`)*
 
 ### 4. Launch Jupyter Notebook:
 ```bash
@@ -82,6 +86,7 @@ jupyter notebook
 - **Python Basics:** Data structures, loops, conditionals, functions, and problem-solving exercises.
 - **NumPy:** Multi-dimensional arrays, mathematical routines, broadcasting, and indexing.
 - **Pandas:** Real-world datasets (IPL, Movies, COVID-19 time-series), Series & DataFrame operations, filtering, grouping, aggregation, and task solutions.
+- **Data Visualization:** Plotting and visual analysis with Matplotlib using cricket (`batter.csv`, `vk.csv`, `sharma-kohli.csv`, `gayle-175.csv`) and `iris.csv` datasets.
 
 ---
 
